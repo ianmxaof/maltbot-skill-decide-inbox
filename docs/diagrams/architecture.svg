@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Maltbot: how the pieces fit</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .box{fill:#1e293b;stroke:#334155;stroke-width:1.5}
+      .hot{fill:#0f2a3a;stroke:#22d3ee;stroke-width:1.5}
+      .store{fill:#1f2937;stroke:#a78bfa;stroke-width:1.5}
+      .ext{fill:#0c2a44;stroke:#38bdf8;stroke-width:1.5}
+      .gate{fill:#2a1f0f;stroke:#f59e0b;stroke-width:1.5}
+      .h{fill:#e2e8f0;font-size:15px;font-weight:600}
+      .s{fill:#94a3b8;font-size:12px}
+      .lane{fill:#64748b;font-size:11px;letter-spacing:.08em}
+      .edge{stroke:#64748b;stroke-width:1.6;fill:none;marker-end:url(#arrow)}
+      .dash{stroke-dasharray:5 4}
+      .elabel{fill:#94a3b8;font-size:11px}
+    </style>
+  </defs>
+  <rect width="960" height="390" fill="#0f172a"/>
+  <text x="32" y="40" fill="#f1f5f9" font-size="20" font-weight="700">Maltbot: how the pieces fit</text>
+  <text x="32" y="62" class="s">Background workers propose; nothing happens until a person decides in one inbox.</text>
+  <text x="32" y="100" class="lane">WORKERS (LOCAL)</text>
+  <text x="300" y="100" class="lane">APP (NEXT.JS)</text>
+  <text x="660" y="100" class="lane">HUMAN</text>
+  <path d="M252,158 L300,158" class="edge"/>
+  <path d="M142,206 L142,262" class="edge"/>
+  <path d="M450,206 L450,262" class="edge"/>
+  <path d="M600,158 L660,158" class="edge"/>
+  <path d="M795,262 L795,206" class="edge"/>
+  <rect x="32" y="110" width="220" height="96" rx="10" class="ext"/>
+  <text x="48" y="138" class="h">Nightly Build worker</text>
+  <text x="48" y="158" class="s">nightly-build-worker/</text>
+  <text x="48" y="174" class="s">RSS feeds + GitHub</text>
+  <text x="48" y="190" class="s">registers, heartbeats</text>
+  <rect x="32" y="262" width="220" height="80" rx="10" class="box"/>
+  <text x="48" y="290" class="h">Ollama (local model)</text>
+  <text x="48" y="310" class="s">summarize, score against</text>
+  <text x="48" y="326" class="s">your keywords</text>
+  <rect x="300" y="110" width="300" height="96" rx="10" class="hot"/>
+  <text x="316" y="138" class="h">API routes (src/app/api)</text>
+  <text x="316" y="158" class="s">workers: register, heartbeat, ingest</text>
+  <text x="316" y="174" class="s">decide: pending, execute, ignore</text>
+  <rect x="300" y="262" width="300" height="80" rx="10" class="store"/>
+  <text x="316" y="290" class="h">Storage (src/lib/db)</text>
+  <text x="316" y="310" class="s">file (.data/*.json) by default</text>
+  <text x="316" y="326" class="s">Supabase or Turso when configured</text>
+  <rect x="660" y="110" width="270" height="96" rx="10" class="hot"/>
+  <text x="676" y="138" class="h">Decide Inbox (dashboard)</text>
+  <text x="676" y="158" class="s">approve / ignore / escalate</text>
+  <text x="676" y="174" class="s">tabs unlock as usage grows</text>
+  <rect x="660" y="262" width="270" height="80" rx="10" class="box"/>
+  <text x="676" y="290" class="h">You</text>
+  <text x="676" y="310" class="s">sign in with Google (NextAuth)</text>
+  <text x="258" y="152" class="elabel">ingest</text>
+  <text x="150" y="240" class="elabel">score</text>
+  <text x="458" y="240" class="elabel">queue</text>
+  <text x="606" y="152" class="elabel">pending</text>
+  <text x="803" y="240" class="elabel">decide</text>
+</svg>

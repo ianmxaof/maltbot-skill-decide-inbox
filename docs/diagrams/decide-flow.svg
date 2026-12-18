@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Maltbot: one item through the Decide Inbox</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .box{fill:#1e293b;stroke:#334155;stroke-width:1.5}
+      .hot{fill:#0f2a3a;stroke:#22d3ee;stroke-width:1.5}
+      .store{fill:#1f2937;stroke:#a78bfa;stroke-width:1.5}
+      .ext{fill:#0c2a44;stroke:#38bdf8;stroke-width:1.5}
+      .gate{fill:#2a1f0f;stroke:#f59e0b;stroke-width:1.5}
+      .h{fill:#e2e8f0;font-size:15px;font-weight:600}
+      .s{fill:#94a3b8;font-size:12px}
+      .lane{fill:#64748b;font-size:11px;letter-spacing:.08em}
+      .edge{stroke:#64748b;stroke-width:1.6;fill:none;marker-end:url(#arrow)}
+      .dash{stroke-dasharray:5 4}
+      .elabel{fill:#94a3b8;font-size:11px}
+    </style>
+  </defs>
+  <rect width="960" height="330" fill="#0f172a"/>
+  <text x="32" y="40" fill="#f1f5f9" font-size="20" font-weight="700">Maltbot: one item through the Decide Inbox</text>
+  <text x="32" y="62" class="s">Every proposal waits in one queue; the person's choice is the only way it moves on.</text>
+  <path d="M170,172 L200,172" class="edge"/>
+  <path d="M350,172 L380,172" class="edge"/>
+  <path d="M530,172 L560,172" class="edge"/>
+  <path d="M710,172 L760,98" class="edge"/>
+  <path d="M710,172 L760,172" class="edge"/>
+  <path d="M710,172 L760,246" class="edge"/>
+  <rect x="20" y="130" width="150" height="84" rx="10" class="ext"/>
+  <text x="36" y="158" class="h">scan</text>
+  <text x="36" y="178" class="s">RSS feeds and</text>
+  <text x="36" y="194" class="s">GitHub repos</text>
+  <rect x="200" y="130" width="150" height="84" rx="10" class="ext"/>
+  <text x="216" y="158" class="h">score</text>
+  <text x="216" y="178" class="s">local model vs</text>
+  <text x="216" y="194" class="s">your keywords</text>
+  <rect x="380" y="130" width="150" height="84" rx="10" class="box"/>
+  <text x="396" y="158" class="h">ingest</text>
+  <text x="396" y="178" class="s">POST to the app</text>
+  <text x="396" y="194" class="s">/api/workers/ingest</text>
+  <rect x="560" y="130" width="150" height="84" rx="10" class="store"/>
+  <text x="576" y="158" class="h">pending</text>
+  <text x="576" y="178" class="s">one queue for</text>
+  <text x="576" y="194" class="s">every proposal</text>
+  <rect x="760" y="70" width="176" height="56" rx="10" class="hot"/>
+  <text x="776" y="98" class="h">approve</text>
+  <rect x="760" y="144" width="176" height="56" rx="10" class="box"/>
+  <text x="776" y="172" class="h">ignore</text>
+  <rect x="760" y="218" width="176" height="56" rx="10" class="gate"/>
+  <text x="776" y="246" class="h">escalate</text>
+</svg>
